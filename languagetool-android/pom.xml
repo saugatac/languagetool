@@ -132,6 +132,7 @@
     <dependency>
       <groupId>io.grpc</groupId>
       <artifactId>grpc-api</artifactId>
+      <version>1.66.0</version>
       <scope>runtime</scope>
     </dependency>
     <!-- No extra API deps shipped here. To run the example main locally include runtime deps via Maven exec or the reactor classpath. -->
