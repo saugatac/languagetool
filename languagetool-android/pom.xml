@@ -128,6 +128,12 @@
       <artifactId>opentelemetry-api</artifactId>
       <scope>runtime</scope>
     </dependency>
+    <!-- Provide gRPC API at runtime to satisfy linkage for rules that reference gRPC types -->
+    <dependency>
+      <groupId>io.grpc</groupId>
+      <artifactId>grpc-api</artifactId>
+      <scope>runtime</scope>
+    </dependency>
     <!-- No extra API deps shipped here. To run the example main locally include runtime deps via Maven exec or the reactor classpath. -->
   </dependencies>
 
