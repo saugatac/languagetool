@@ -31,8 +31,11 @@
         </developer>
     </developers>
     <modules>
+        <!-- Minimal build for Android use-case: core + English + android -->
         <module>languagetool-core</module>
         <module>languagetool-language-modules/en</module>
+        <module>languagetool-android</module>
+        <!-- Original modules commented out for this branch:
         <module>languagetool-language-modules/fa</module>
         <module>languagetool-language-modules/ar</module>
         <module>languagetool-language-modules/fr</module>
@@ -59,7 +62,6 @@
         <module>languagetool-language-modules/ro</module>
         <module>languagetool-language-modules/sk</module>
         <module>languagetool-language-modules/sl</module>
-        <!-- re-add when a maintainer is found: <module>languagetool-language-modules/sr</module>-->
         <module>languagetool-language-modules/es</module>
         <module>languagetool-language-modules/sv</module>
         <module>languagetool-language-modules/ta</module>
@@ -77,7 +79,8 @@
         <module>languagetool-http-client</module>
         <module>languagetool-tools</module>
         <module>languagetool-dev</module>
-        <!--        <module>languagetool-rpm-package</module>-->
+        <module>languagetool-rpm-package</module>
+        -->
         <!-- don't add languagetool-client-example here, it's built manually only -->
     </modules>
 
