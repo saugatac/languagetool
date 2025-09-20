@@ -17,6 +17,29 @@ public class EnglishGrammarTest {
     public void testSimpleGrammar() throws IOException {
         check("A apple a day keep the doctor away.");
         check("She go to school yesterday.");
+        // check("She goes to market yesterday.");
+        check("I have a umbrella.");
+        check("She go to market yesterday.");  
+        check("He don't likes mangoes.");  
+        check("They is playing football in the park.");  
+        check("I am agree with you.");  
+        check("Does she goes to school daily?");  
+        check("We was very tired after the trip.");  
+        check("The informations are not correct.");  
+        // check("He is senior from me.");  
+        check("Me and him are good friends.");  
+        check("She did not went to the party.");  
+        check("There is many reasons for this problem.");  
+        check("He speak English very good.");  
+        check("The teacher explained me the lesson.");  
+        // check("Neither of the boys have done their homework.");  
+        check("Each of the players are wearing new shoes.");  
+        check("He is married with a doctor.");  
+        // check("She suggested me to go there.");  
+        check("You must return back the book tomorrow.");  
+        check("I look forward to meet you.");  
+        // check("The news are very shocking today.");  
+
     }
     private void check(String sentence) throws IOException{
         JLanguageTool lt = new JLanguageTool(new AmericanEnglish());

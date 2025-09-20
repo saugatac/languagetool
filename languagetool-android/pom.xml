@@ -59,6 +59,10 @@
           <groupId>io.prometheus</groupId>
           <artifactId>simpleclient_guava</artifactId>
         </exclusion>
+        <exclusion>
+          <groupId>com.google.protobuf</groupId>
+          <artifactId>protobuf-java</artifactId>
+        </exclusion>
         
       </exclusions>
     </dependency>
@@ -111,22 +115,6 @@
       </exclusions>
     </dependency>
 
-    <!-- Provide minimal APIs required by core without transports -->
-    <dependency>
-      <groupId>io.grpc</groupId>
-      <artifactId>grpc-api</artifactId>
-      <version>${io.grpc.version}</version>
-    </dependency>
-    <dependency>
-      <groupId>io.grpc</groupId>
-      <artifactId>grpc-stub</artifactId>
-      <version>${io.grpc.version}</version>
-    </dependency>
-    <dependency>
-      <groupId>io.github.resilience4j</groupId>
-      <artifactId>resilience4j-circuitbreaker</artifactId>
-      <version>${io.github.resilience4j.version}</version>
-    </dependency>
 
     <!-- Test only -->
     <dependency>
@@ -134,12 +122,13 @@
       <artifactId>junit</artifactId>
       <scope>test</scope>
     </dependency>
-    <!-- Minimal runtime dep to satisfy TelemetryProvider without exporters -->
+    <!-- Provide the OpenTelemetry API at runtime so TelemetryProvider can initialize without pulling exporters -->
     <dependency>
       <groupId>io.opentelemetry</groupId>
       <artifactId>opentelemetry-api</artifactId>
-      <version>${io.opentelemetry.version}</version>
+      <scope>runtime</scope>
     </dependency>
+    <!-- No extra API deps shipped here. To run the example main locally include runtime deps via Maven exec or the reactor classpath. -->
   </dependencies>
 
   <build>
