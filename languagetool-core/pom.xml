@@ -9,6 +9,7 @@
     </parent>
 
     <artifactId>languagetool-core</artifactId>
+    <version>6.5-patched</version>
     <packaging>jar</packaging>
     <name>LanguageTool Style and Grammar Checker Core</name>
     <description>LanguageTool is an Open Source proofreading software for English, French, German, Polish, Romanian, and
