@@ -6,7 +6,7 @@
 
     <groupId>org.languagetool</groupId>
     <artifactId>languagetool-parent</artifactId>
-    <version>6.5-patched</version>
+    <version>6.5.1</version>
     <packaging>pom</packaging>
     <name>LanguageTool</name>
     <description>A style and grammar checker for many languages</description>

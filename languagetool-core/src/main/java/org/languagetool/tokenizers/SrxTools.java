@@ -48,7 +48,7 @@ final class SrxTools {
         BufferedReader srxReader = new BufferedReader(new InputStreamReader(inputStream, StandardCharsets.UTF_8))
       ) {
         Map<String, Object> parserParameters = new HashMap<>();
-        parserParameters.put(Srx2SaxParser.VALIDATE_PARAMETER, true);
+        parserParameters.put(Srx2SaxParser.VALIDATE_PARAMETER, false);
         SrxParser srxParser = new Srx2SaxParser(parserParameters);
         return srxParser.parse(srxReader);
       }

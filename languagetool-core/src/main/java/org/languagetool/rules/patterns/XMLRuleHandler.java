@@ -423,6 +423,11 @@ public class XMLRuleHandler extends DefaultHandler {
           + pLocator.getLineNumber() + ", column: "
           + pLocator.getColumnNumber() + ".");
     } else if (Integer.parseInt(attrs.getValue("no")) < 1 && regex.length() == 0) {
+      System.err.println("Invalid reference number: " + attrs.getValue("no"));
+      System.err.println(attrs);
+      
+
+      // System.err.println(attrs.getValue("no"));
       throw new SAXException("References must be larger than 0: "
           + attrs.getValue("no") + "\n Line: " + pLocator.getLineNumber()
           + ", column: " + pLocator.getColumnNumber() + ".");
@@ -702,10 +707,20 @@ public class XMLRuleHandler extends DefaultHandler {
 
   private final Map<Triple<String, Boolean, Boolean>, StringMatcher> internedMatchers = new HashMap<>();
 
-  private StringMatcher internMatcher(String text, boolean regexp, boolean caseSensitive) {
-    text = internString(PatternToken.normalizeTextPattern(text));
+  private StringMatcher internMatcher(String text1, boolean regexp, boolean caseSensitive) {
+    String text = internString(PatternToken.normalizeTextPattern(text1));
+    try{
     return internedMatchers.computeIfAbsent(Triple.of(text, regexp, caseSensitive), t ->
       StringMatcher.create(t.getLeft(), t.getMiddle(), t.getRight(), this::internString));
+    } catch (Exception e) {
+      System.err.println("Error in rule " + id + " at line " + xmlLineNumber +
+          (xmlLineNumberAntiPattern != -1 ? ("/" + xmlLineNumberAntiPattern) : "") +
+          ": " + e.getMessage());
+      System.err.println("Problematic text: " + text1+"::"+ text + ", regexp=" + regexp + ", caseSensitive=" + caseSensitive);
+      throw new RuntimeException("Error in rule " + id + " at line " + xmlLineNumber +
+          (xmlLineNumberAntiPattern != -1 ? ("/" + xmlLineNumberAntiPattern) : "") +
+          ": " + e.getMessage(), e);
+    }
   }
 
   private final Map<Triple<String, Boolean, Boolean>, PatternToken.PosToken> internedPos = new HashMap<>();
