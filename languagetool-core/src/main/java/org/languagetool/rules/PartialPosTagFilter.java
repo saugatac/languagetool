@@ -25,8 +25,8 @@ import org.languagetool.rules.patterns.RuleFilter;
 
 import java.util.List;
 import java.util.Map;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 /**
  * Filters rule matches so that only matches are kept where a <em>part of the

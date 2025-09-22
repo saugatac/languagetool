@@ -31,7 +31,7 @@ import org.languagetool.language.identifier.detector.UnicodeBasedDetector;
 
 import java.io.IOException;
 import java.util.*;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 import java.util.stream.Collectors;
 
 public abstract class LanguageIdentifier {

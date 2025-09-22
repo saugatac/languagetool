@@ -21,8 +21,8 @@ package org.languagetool.rules;
 import java.util.Calendar;
 import java.util.List;
 import java.util.Map;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 import org.apache.commons.lang3.StringUtils;
 import org.languagetool.AnalyzedTokenReadings;

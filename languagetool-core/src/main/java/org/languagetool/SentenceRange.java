@@ -24,7 +24,7 @@ import org.languagetool.markup.AnnotatedText;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 /**
  * A range in a text that makes up a sentence.

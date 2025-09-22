@@ -18,7 +18,7 @@
  */
 package org.languagetool.rules.patterns;
 
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 import org.languagetool.AnalyzedTokenReadings;
 import org.languagetool.synthesis.Synthesizer;

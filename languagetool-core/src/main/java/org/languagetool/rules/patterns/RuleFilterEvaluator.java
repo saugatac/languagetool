@@ -24,7 +24,7 @@ import org.languagetool.rules.RuleMatch;
 
 import java.io.IOException;
 import java.util.*;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 /**
  * Evaluates a {@link RuleFilter}.

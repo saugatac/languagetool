@@ -36,7 +36,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Predicate;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 import java.util.regex.PatternSyntaxException;
 
 public class BaseSynthesizer implements Synthesizer {

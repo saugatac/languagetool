@@ -5,7 +5,7 @@
   <parent>
     <groupId>org.languagetool</groupId>
     <artifactId>languagetool-parent</artifactId>
-    <version>6.5</version>
+    <version>6.5.1</version>
   </parent>
 
   <artifactId>languagetool-android</artifactId>
@@ -17,6 +17,7 @@
     <dependency>
       <groupId>org.languagetool</groupId>
       <artifactId>languagetool-core</artifactId>
+      <version>6.5.1</version>
       <exclusions>
         <!-- Exclude network, telemetry, and Prometheus/metrics related deps -->
         <exclusion>
@@ -66,6 +67,7 @@
     <dependency>
       <groupId>org.languagetool</groupId>
       <artifactId>language-en</artifactId>
+      <version>6.5.1</version>
       <exclusions>
         <exclusion>
           <groupId>io.grpc</groupId>

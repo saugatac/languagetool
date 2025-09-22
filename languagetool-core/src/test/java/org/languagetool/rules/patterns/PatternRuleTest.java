@@ -34,8 +34,8 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 import java.util.concurrent.atomic.AtomicInteger;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 import static org.junit.Assert.*;
 

@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.languagetool</groupId>
         <artifactId>languagetool-parent</artifactId>
-        <version>6.5</version>
+        <version>6.5.1</version>
     </parent>
 
     <artifactId>languagetool-core</artifactId>
@@ -292,6 +292,51 @@
                         <goals>
                             <goal>test-jar</goal>
                         </goals>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>3.5.1</version> <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>shade</goal>
+                        </goals>
+                        <configuration>
+    <relocations>
+        <relocation>
+            <pattern>com.google.common</pattern>
+            <shadedPattern>org.languagetool.shadow.guava</shadedPattern>
+        </relocation>
+        
+        <relocation>
+            <pattern>com.google.errorprone.annotations</pattern>
+            <shadedPattern>org.languagetool.shadow.errorprone</shadedPattern>
+        </relocation>
+        <relocation>
+            <pattern>com.google.j2objc.annotations</pattern>
+            <shadedPattern>org.languagetool.shadow.j2objc</shadedPattern>
+        </relocation>
+        <relocation>
+            <pattern>javax.annotation</pattern>
+            <shadedPattern>org.languagetool.shadow.javax</shadedPattern>
+        </relocation>
+        <relocation>
+            <pattern>org.jetbrains.annotations</pattern>
+            <shadedPattern>org.languagetool.shadow.jetbrains</shadedPattern>
+        </relocation>
+        <relocation>
+            <pattern>org.intellij.lang.annotations</pattern>
+            <shadedPattern>org.languagetool.shadow.intellij</shadedPattern>
+        </relocation>
+        <relocation>
+            <pattern>com.google.thirdparty.publicsuffix</pattern>
+            <shadedPattern>org.languagetool.shadow.publicsuffix</shadedPattern>
+        </relocation>
+            </relocations>
+</configuration>
                     </execution>
                 </executions>
             </plugin>

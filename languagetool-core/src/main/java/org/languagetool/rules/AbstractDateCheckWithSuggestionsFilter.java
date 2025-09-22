@@ -29,8 +29,8 @@ import org.slf4j.LoggerFactory;
 import java.util.Calendar;
 import java.util.List;
 import java.util.Map;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 /**
  * Accepts rule matches if a date doesn't match the accompanying weekday, e.g. if {@code Monday, 8 November 2003}

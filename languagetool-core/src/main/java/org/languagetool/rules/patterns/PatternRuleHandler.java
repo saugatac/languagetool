@@ -30,7 +30,7 @@ import java.io.IOException;
 import java.net.MalformedURLException;
 import java.net.URL;
 import java.util.*;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 public class PatternRuleHandler extends XMLRuleHandler {
 
@@ -761,6 +761,7 @@ public class PatternRuleHandler extends XMLRuleHandler {
       shortMessage = messages.getString("desc_repetition_short");
     }
     if (numElement >= elemList.size()) {
+      try{
       AbstractPatternRule rule;
       if (tmpPatternTokens.size() > 0) {
         rule = new PatternRule(id, language, tmpPatternTokens, name,
@@ -793,6 +794,9 @@ public class PatternRuleHandler extends XMLRuleHandler {
       setRuleFilter(filterClassName, filterArgs, rule);
       prepareRule(rule);
       rules.add(rule);
+    }catch(Exception e){
+      // System.err.println("Error when creating rule "+id+" in "+sourceFile+":"+xmlLineNumber);
+    }
     } else {
       PatternToken patternToken = elemList.get(numElement);
       if (patternToken.hasOrGroup()) {

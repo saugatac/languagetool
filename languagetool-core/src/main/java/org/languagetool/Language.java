@@ -50,10 +50,10 @@ import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.function.Function;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
 
-import static java.util.regex.Pattern.*;
+import static org.languagetool.rules.patterns.regex.Pattern.*;
 
 /**
  * Base class for any supported language (English, German, etc). Language classes
@@ -74,7 +74,7 @@ public abstract class Language {
   private static final SentenceTokenizer SENTENCE_TOKENIZER = new SimpleSentenceTokenizer();
   private static final WordTokenizer WORD_TOKENIZER = new WordTokenizer();
   private static final Pattern INSIDE_SUGGESTION = compile("<suggestion>(.+?)</suggestion>");
-  private static final Pattern APOSTROPHE = compile("([\\p{L}\\d-])'([\\p{L}«])",
+  private static final Pattern APOSTROPHE = compile("([a-zA-Z\\d-])'([a-zA-Z«])",
     CASE_INSENSITIVE | UNICODE_CASE);
 
   private static final Pattern SUGGESTION_OPEN_TAG = compile("<suggestion>");

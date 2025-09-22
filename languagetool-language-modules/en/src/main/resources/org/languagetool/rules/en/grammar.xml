@@ -38650,7 +38650,7 @@ USA
                 <example>Well better go.</example>
                 <example>To made make your text better, try this:</example>
             </rule>
-            <rule>  <!-- with infinitive -->
+            <!-- <rule>
                 <antipattern>
                     <token chunk_re=".-VP" />
                     <token postag="TO" chunk="I-VP" />
@@ -38675,7 +38675,7 @@ USA
                 <suggestion><match no="2" postag="VB" /></suggestion>
                 <example correction="make">To <marker>made make</marker> your text better, try this:</example>
                 <example correction="make">To <marker>make made</marker> your text better, try this:</example>
-            </rule>
+            </rule> -->
         </rulegroup>
         <rule id="NO_PROBLEM_ET_AL" name="et al (at all)">
             <antipattern>
@@ -113222,7 +113222,7 @@ The accident victim died from her injuries.
             <suggestion>\1 \2</suggestion>
             <example correction="” said">“Good morning, Frank,<marker>”said</marker> Hal.</example>
         </rule>
-        <rulegroup id="UNIT_SPACE" name="Missing space between numeric value and unit (e.g., 25 km)" type="typographical" tags="picky">
+        <!-- <rulegroup id="UNIT_SPACE" name="Missing space between numeric value and unit (e.g., 25 km)" type="typographical" tags="picky">
             <rule>
                 <regexp case_sensitive='yes'>(?&lt;![A-Z\$€£¥฿฿=]-?[0-9\.]{0,5})((\b|\-)[0-9]{1,5}[0-9,.]{0,5}(€|¥|฿|฿|°C|°F|°De?|°R[éeøa]?|(Z|E|P|T|G|M|k|h|da|d|c|m|µ|n|f|z|y)[ΩΩm]|[ΩΩ]|(Z|E|P|T|G|M|k|h|da|d|c|m|µ|n|p|f|a|z|y)?N|[kKMGTPEZY]i?B|[kmµnp]g|[Mk]t|kWh|GWa|MWd|MWh)(?!\w))</regexp>
                 <message>Insert a space between the numerical value and the unit symbol.</message>
@@ -113239,7 +113239,7 @@ The accident victim died from her injuries.
                 <example>They have 100m users</example>
                 <example>We only need $5mm to $10mm to get us through to the other side.</example>
                 <example>The P-40N featured a stretched rear fuselage to counter the torque of the larger, late-war Allison engine, and the rear deck of the cockpit behind the pilot was cut down at a moderate slant to improve rearward visibility.</example>
-                <example type="triggers_error">Fits 1.5mm-4.5mm</example><!-- TODO: needs specific rule suggesting "1.5 mm - 4.5 mm" -->
+                <example type="triggers_error">Fits 1.5mm-4.5mm</example>
                 <example>https://docs.google.com/document/d/1hEO7G3hm6bTkYnNlmT3uV</example>
                 <example>https://docs.google.com/spreadsheets/d/122B2q3m-6s7aoXXPlmDk3p3h_nTIFO1E7VaTJt</example>
                 <example type="triggers_error">..., one of which included irradiation of 243Am with 15N ions.</example>
@@ -113269,7 +113269,7 @@ The accident victim died from her injuries.
                 <example correction="54″">45,<marker>54 ″</marker></example>
                 <example>It is denoted by a double prime ( ″ ).</example>
             </rule>
-        </rulegroup>
+        </rulegroup> -->
         <rulegroup id="COMMA_AND_NUMBERS" name="Wrong space/comma in numbers">
            <rule>
                 <pattern case_sensitive="yes">

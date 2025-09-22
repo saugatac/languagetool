@@ -22,7 +22,7 @@ package org.languagetool.rules;
 import java.io.IOException;
 import java.util.List;
 import java.util.Map;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 import org.languagetool.AnalyzedTokenReadings;
 import org.languagetool.rules.patterns.RuleFilter;

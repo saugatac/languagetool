@@ -29,7 +29,7 @@ import org.slf4j.LoggerFactory;
 
 import java.util.*;
 import java.util.concurrent.atomic.AtomicInteger;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 import static org.languagetool.JLanguageTool.*;
 

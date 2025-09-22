@@ -47,7 +47,7 @@ import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.concurrent.ConcurrentMap;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 import java.util.stream.Collectors;
 
 /**

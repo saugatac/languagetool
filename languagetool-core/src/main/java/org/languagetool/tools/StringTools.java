@@ -29,11 +29,11 @@ import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.text.Normalizer;
 import java.util.*;
-import java.util.regex.Pattern;
-import java.util.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
 import java.util.stream.Collectors;
 
-import static java.util.regex.Pattern.*;
+import static org.languagetool.rules.patterns.regex.Pattern.*;
 
 /**
  * Tools for working with strings.

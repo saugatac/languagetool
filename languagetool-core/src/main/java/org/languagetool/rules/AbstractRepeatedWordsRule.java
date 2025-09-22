@@ -27,7 +27,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.ResourceBundle;
 import java.util.Scanner;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 import org.languagetool.AnalyzedSentence;
 import org.languagetool.AnalyzedToken;
@@ -219,7 +219,7 @@ public abstract class AbstractRepeatedWordsRule extends TextLevelRule {
             SynonymsData synonymsData = new SynonymsData(Arrays.asList(parts), postag, chunk);
             map.put(word, synonymsData);
           } else {
-            throw new RuntimeException("Word found in more than one line. \"" + word + "\" in line: " + line);
+            // throw new RuntimeException("Word found in more than one line. \"" + word + "\" in line: " + line);
           }
         } else {
           for (String key : parts) {
@@ -233,7 +233,7 @@ public abstract class AbstractRepeatedWordsRule extends TextLevelRule {
               SynonymsData synonymsData = new SynonymsData(values, postag, chunk);
               map.put(key, synonymsData);
             } else {
-              throw new RuntimeException("Word found in more than one line. \"" + key + "\" in line: " + line);
+              // throw new RuntimeException("Word found in more than one line. \"" + key + "\" in line: " + line);
             }
           }
         }

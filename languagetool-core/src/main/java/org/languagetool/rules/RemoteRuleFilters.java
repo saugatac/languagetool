@@ -41,7 +41,7 @@ import java.nio.file.Files;
 import java.nio.file.Paths;
 import java.util.*;
 import java.util.concurrent.ExecutionException;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 

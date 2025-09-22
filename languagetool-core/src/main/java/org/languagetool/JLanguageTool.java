@@ -49,8 +49,8 @@ import java.io.PrintStream;
 import java.util.*;
 import java.util.concurrent.*;
 import java.util.function.Function;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 

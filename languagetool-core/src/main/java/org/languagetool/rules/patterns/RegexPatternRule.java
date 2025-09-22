@@ -29,8 +29,8 @@ import org.languagetool.tools.InterruptibleCharSequence;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 /**
  * Matches 'regexp' elements from XML rules against sentences.

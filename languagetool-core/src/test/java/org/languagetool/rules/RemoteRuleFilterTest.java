@@ -30,7 +30,7 @@ import org.languagetool.rules.patterns.RuleIdValidator;
 
 import java.io.IOException;
 import java.util.*;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 import java.util.regex.PatternSyntaxException;
 import java.util.stream.Collectors;
 

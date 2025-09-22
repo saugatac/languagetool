@@ -23,7 +23,7 @@ import org.jetbrains.annotations.Nullable;
 import org.junit.Test;
 
 import java.util.Arrays;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 import java.util.regex.PatternSyntaxException;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;

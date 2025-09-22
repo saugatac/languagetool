@@ -23,7 +23,7 @@ import org.languagetool.AnalyzedSentence;
 import org.languagetool.rules.RuleMatch;
 
 import java.util.Map;
-import java.util.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Matcher;
 
 /**
  * Filter rule matches after a RegexPatternRule has matched already.

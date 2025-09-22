@@ -4,8 +4,8 @@ package org.languagetool.synthesis;
  * 2009-2010 (c) László Németh
  * License: LGPL/BSD dual license */
 
-import java.util.regex.Pattern;
-import java.util.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
 import java.util.ArrayList;
 
 public class Soros {

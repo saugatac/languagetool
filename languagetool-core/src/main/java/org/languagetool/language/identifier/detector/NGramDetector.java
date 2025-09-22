@@ -25,13 +25,13 @@ import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.text.Normalizer;
 import java.util.*;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 import java.util.stream.Collectors;
 import java.util.zip.ZipFile;
 
 import static java.lang.StrictMath.log;
 import static java.lang.StrictMath.min;
-import static java.util.regex.Pattern.compile;
+import static org.languagetool.rules.patterns.regex.Pattern.compile;
 
 public class NGramDetector {
 

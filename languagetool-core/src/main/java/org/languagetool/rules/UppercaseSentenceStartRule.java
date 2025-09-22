@@ -21,7 +21,7 @@ package org.languagetool.rules;
 import java.io.IOException;
 import java.net.URL;
 import java.util.*;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 import org.apache.commons.lang3.StringUtils;
 import org.jetbrains.annotations.Nullable;
@@ -31,7 +31,7 @@ import org.languagetool.Language;
 import org.languagetool.tokenizers.WordTokenizer;
 import org.languagetool.tools.StringTools;
 
-import static java.util.regex.Pattern.compile;
+import static org.languagetool.rules.patterns.regex.Pattern.compile;
 
 /**
  * Checks that a sentence starts with an uppercase letter.

@@ -25,8 +25,8 @@ import org.languagetool.rules.patterns.RuleFilter;
 import java.util.Calendar;
 import java.util.List;
 import java.util.Map;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 /**
  * Checks if a given date is in the future

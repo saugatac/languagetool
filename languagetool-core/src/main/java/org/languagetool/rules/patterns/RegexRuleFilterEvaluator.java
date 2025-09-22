@@ -24,7 +24,7 @@ import org.languagetool.rules.RuleMatch;
 
 import java.util.HashMap;
 import java.util.Map;
-import java.util.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Matcher;
 
 /**
  * Evaluates a {@link RegexRuleFilter} for {@link RegexPatternRule}s.

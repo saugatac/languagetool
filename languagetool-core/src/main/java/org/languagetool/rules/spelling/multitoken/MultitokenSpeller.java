@@ -32,9 +32,9 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.*;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
-import static java.util.regex.Pattern.*;
+import static org.languagetool.rules.patterns.regex.Pattern.*;
 
 public class MultitokenSpeller {
 

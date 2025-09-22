@@ -24,7 +24,7 @@ import org.languagetool.broker.ResourceDataBroker;
 
 import java.io.*;
 import java.util.*;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 /**
  * Information about common words - use as a fallback if language identification yields low confidence.

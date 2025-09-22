@@ -27,7 +27,7 @@ import org.languagetool.tools.StringTools;
 import java.io.IOException;
 import java.text.MessageFormat;
 import java.util.*;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 /**
  * A rule that warns on long sentences.

@@ -23,8 +23,8 @@ import org.languagetool.AnalyzedSentence;
 import org.languagetool.rules.RuleMatch;
 
 import java.util.Map;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Matcher;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 /**
  * Filters matches that match a regex. Limitations: 1. antipatterns cannot contain spaces,

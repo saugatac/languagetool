@@ -20,7 +20,7 @@ package org.languagetool.rules.spelling;
 
 import java.util.Arrays;
 import java.util.List;
-import java.util.regex.Pattern;
+import org.languagetool.rules.patterns.regex.Pattern;
 
 /**
  * @since 5.4
