@@ -86,9 +86,7 @@ public final class StringTools {
   private static final Pattern PUNCTUATION_PATTERN = compile("[\\p{IsPunctuation}']", DOTALL);
   private static final Pattern NOT_WORD_CHARACTER = compile("[^\\p{L}]", DOTALL);
   private static final Pattern NOT_WORD_STR = compile("[^\\p{L}]+", DOTALL);
-  // private static final Pattern PATTERN = compile("(?U)[^\\p{Space}\\p{Alnum}\\p{Punct}]");
-  // This is the corrected line
-private static final Pattern PATTERN = compile("[^\\p{Space}\\p{Alnum}\\p{Punct}]");
+  private static final Pattern PATTERN = compile("(?U)[^\\p{Space}\\p{Alnum}\\p{Punct}]");
   private static final Pattern DIACRIT_MARKS = compile("[\\p{InCombiningDiacriticalMarks}]");
   // Sets of words used for titlecasing in a few locales; useful for named entities in foreign languages, esp. English
   private static final Set<String> ENGLISH_TITLECASE_EXCEPTIONS = Collections.unmodifiableSet(
