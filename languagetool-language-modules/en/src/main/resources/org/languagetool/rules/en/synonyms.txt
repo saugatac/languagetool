@@ -20,7 +20,6 @@ usually=typically;often;frequently
 weird=odd;peculiar;unusual
 whole=entire;full;complete
 
-#no equal sign: all words are perfectly equivalent
 #comprehensive;global;inclusive;all-embracing
 
 several/JJ/.*-NP.*=many;numerous;various;countless
